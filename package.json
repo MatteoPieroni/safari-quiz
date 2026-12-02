@@ -20,7 +20,7 @@
     "react-dom": "19.2.3"
   },
   "devDependencies": {
-    "@playwright/test": "^1.57.0",
+    "@playwright/test": "^1.65.2",
     "@types/dom-speech-recognition": "^0.0.7",
     "@types/fuzzyset": "^1.0.7",
     "@types/node": "^20",
@@ -30,6 +30,7 @@
     "dotenv": "^17.2.3",
     "eslint": "^9",
     "eslint-config-next": "16.1.0",
+    "playwright": "^1.65.2",
     "typescript": "^5"
   },
   "overrides": {
