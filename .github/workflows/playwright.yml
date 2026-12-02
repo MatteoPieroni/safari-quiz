@@ -10,7 +10,7 @@ jobs:
       TEST_USER_EMAIL: ${{secrets.TEST_USER_EMAIL}}
       TEST_USER_PASSWORD: ${{secrets.TEST_USER_PASSWORD}}
     timeout-minutes: 30
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Print env
         run: echo "Env vars $TEST_USER_EMAIL"
